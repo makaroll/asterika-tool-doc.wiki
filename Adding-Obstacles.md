@@ -1,5 +1,3 @@
-# Adding Obstacles
-
 The six things you can place on a beat, and the fields each one uses.
 
 ## Placing one

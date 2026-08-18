@@ -1,5 +1,3 @@
-# Exporting
-
 **Export Chart** sends the finished chart out of the editor by opening the file explorer.
 
 ## Title of chart file

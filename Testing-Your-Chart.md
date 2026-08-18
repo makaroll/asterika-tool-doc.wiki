@@ -1,5 +1,3 @@
-# Testing Your Chart
-
 **Game Preview** checks placement. **Test Play** checks a real run.
 
 ## Game Preview vs Test Play

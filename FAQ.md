@@ -1,5 +1,3 @@
-# FAQ
-
 ### Nothing in the editor responds. Is it broken?
 
 Pick a track first. Until then, only **Open Guide** and **Exit** work.

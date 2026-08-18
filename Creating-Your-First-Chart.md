@@ -1,5 +1,3 @@
-# Creating Your First Chart
-
 ## 8-step walkthrough
 
 A simple walkthrough, from picking a song to Export.

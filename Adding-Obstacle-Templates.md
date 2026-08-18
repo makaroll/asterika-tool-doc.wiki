@@ -1,5 +1,3 @@
-# Adding Obstacle Templates
-
 A template is a multi-obstacle pattern in the **Type** dropdown, prefixed `T-`.
 
 Place one like an obstacle: select a beat, **Add Obstacle**, pick a `T-` type, set parameters, **Save**. It expands into several obstacles across several beats.

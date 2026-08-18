@@ -1,5 +1,3 @@
-# Difficulty
-
 One chart holds all four **Difficulty Levels**. Each obstacle declares which levels it appears at.
 
 ## Difficulties

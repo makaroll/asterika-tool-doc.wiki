@@ -1,5 +1,3 @@
-# The Editor Screen
-
 What every region of the editor is for.
 
 ## Anatomy

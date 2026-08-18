@@ -1,4 +1,4 @@
-# Home
+| [English](Home) | [日本語](ホーム) | [한국어](홈) |
 
 Asterika Chart Creator can be used to create custom charts of the official music included with the game. Please use this wiki as your guide in learning and using the Chart Creator in Asterika.
 

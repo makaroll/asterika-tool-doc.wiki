@@ -1,5 +1,3 @@
-# Range Selection and Editing
-
 Select a range of beats, then do one thing to everything inside it.
 
 ## Selecting a range
